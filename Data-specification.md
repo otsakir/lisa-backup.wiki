@@ -4,11 +4,15 @@ Task files are created under ~/.lbackup and are named as *.task. They are serial
 
 | Field name           | Type | Description |
 | -------------------- | -----| -------------------------------------------- |
-| systemdId    | QString | identifier part for the systemd service name |
-| friendlyName | QString | user friendly name of the task               |
-| systemdMountUnit | QString |e.g.  media-username-label |
-| destinationBasePath | QString | root directory of the inserted medium when mounted |
-| destinationBaseSuffixPath | QString |together with 'destinationBasePath' forms the destination directory for the backup |
-| omtEnabled | bool | on-mount-triggering enabled |
+| magic number (header) | uint 32 | use value 0x6C697361 - i.e. l-i-s-a |
+| Task file version (header) | int32 | task file version | 
+| QDataStream qversion (header) | uint 32 | version of Qt data serialization protocol |
+| backupDetails | BackupDetais | generic task info like name, systemd fields and destination path|
+| vector of source detail entries |QVector of SourceDetails| each entry describes a source to backup files from |
+
+
+#### Rational
+
+For proper implementation of versioning in files in Qt see [this](https://doc.qt.io/qt-5/qdatastream.html]). This is not a proper implementation. It does store an integer value for versioning and maps that to a specific QT DataStream version though.
 
 
