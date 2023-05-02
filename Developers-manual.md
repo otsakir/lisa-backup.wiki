@@ -55,6 +55,13 @@ This will create an appriately named .deb package and place it in the 'packaging
     .../packaging $ ls lbackup_*
     lbackup_0.1.0-1_amd64.deb  lbackup_0.2.0-1_amd64.deb
 
+Custom compressed binary packages with installation scripts are proposed instead of the debian for these early stages of development. To create such a binary:
+
+    .../packaging $ make installer
+
+Check for `lbackup.tar.gz`.
+
+
 
 
 
