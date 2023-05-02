@@ -31,6 +31,14 @@ Assuming there is a proper binary at hand, make sure `/opt/lbackup` looks like t
 1 directory, 4 files
 ```
 
+## Helper scripts
+
+`install-systemd-hook.sh`
+
+To remove a systemd service handler named lbackup-**test**.service (under /etc/systemd/system)
+
+    $ /opt/lbackup/install-systemd-hook.sh remove -s test
+
 
 
 
