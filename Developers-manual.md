@@ -39,6 +39,22 @@ To remove a systemd service handler named lbackup-**test**.service (under /etc/s
 
     $ /opt/lbackup/install-systemd-hook.sh remove -s test
 
+## Versioning and packaging
+
+The version of the application is currently set in packaging/lbackup/DEBIAN/control file. Use this command to see it:
+
+    .../packaging $ grep Version  lbackup/DEBIAN/control | sed -e "s/Version:\s*//" -e "s/\s+//"
+    0.1.0
+
+To create a debian package:
+
+    .../packaging $ make debian
+
+This will create an appriately named .deb package and place it in the 'packaging' directory:
+
+    .../packaging $ ls lbackup_*
+    lbackup_0.1.0-1_amd64.deb  lbackup_0.2.0-1_amd64.deb
+
 
 
 
