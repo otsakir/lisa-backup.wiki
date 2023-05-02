@@ -46,20 +46,20 @@ The version of the application is currently set in packaging/lbackup/DEBIAN/cont
     .../packaging $ grep Version  lbackup/DEBIAN/control | sed -e "s/Version:\s*//" -e "s/\s+//"
     0.1.0
 
+### Debian
+
 To create a debian package:
 
     .../packaging $ make debian
 
-This will create an appriately named .deb package and place it in the 'packaging' directory:
+This will create an appropriately named .deb package like _lbackup_0.2.0-1_amd64.deb_ and place it in the 'packaging' directory.
 
-    .../packaging $ ls lbackup_*
-    lbackup_0.1.0-1_amd64.deb  lbackup_0.2.0-1_amd64.deb
-
+### .tar.gz packages
 Custom compressed binary packages with installation scripts are proposed instead of the debian for these early stages of development. To create such a binary:
 
     .../packaging $ make installer
 
-Check for `lbackup.tar.gz`.
+Check for _lbackup.tar.gz_.
 
 
 
