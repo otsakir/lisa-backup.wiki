@@ -15,12 +15,15 @@
     2 - Errors
 
 ### ApplicationFilePath
+TBD
 
 ### triggersAsUuids
  
 Map of [taskname, triggering-uuid]
 
+#### debug print
 
+QMap(("asdf", QVariant(QString, "7e28f3bc-e41a-401f-b17f-c1bf19d47b45"))("ffff", QVariant(QString, "7e28f3bc-e41a-401f-b17f-c1bf19d47b45"))("ffffff", QVariant(QString, "7e28f3bc-e41a-401f-b17f-c1bf19d47b45")))
 
  
 
