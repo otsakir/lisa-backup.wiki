@@ -1,3 +1,29 @@
+## Settings
+
+### initialized
+    true/false
+
+### taskrunner/mode
+    1 - GUI
+    2 - Scripts
+
+### taskrunner/ShowConfirmation
+    2 - show a message box when a task is triggered
+
+### logging/loglevel
+    1 - All
+    2 - Errors
+
+### ApplicationFilePath
+
+### triggersAsUuids
+ 
+Map of [taskname, triggering-uuid]
+
+
+
+ 
+
 ## Task file
 
 Task files are created under ~/.lbackup and are named as *.task. They are serialized using _QDataStream_ and have the following data structure:
