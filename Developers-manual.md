@@ -1,3 +1,9 @@
+## Running in DEV mode
+
+Lisa Backup can be build in 'DEV' mode in order to use a different set of configuration files and settings. It allows working on the development of the application without messing with the production version of the application that may be present in the developer's environment. To build in DEV mode set the `RUN_MODE` cmake property to 'DEV'. 
+
+You can find more information on DEV mode and implementation details [here]( https://github.com/otsakir/lisa-backup/issues/91).
+
 ## Directories
 
 The following directories are used
